@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="教学设备采购招标助手">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A4A50"/>
+      <stop offset="1" stop-color="#1F9C8C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#4AC4B4"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#86DED2"/>
+
+  <!-- interactive display panel -->
+  <rect x="300" y="330" width="424" height="360" rx="36" fill="#FFFFFF"/>
+  <rect x="330" y="360" width="364" height="300" rx="18" fill="#06333A"/>
+
+  <!-- golden set square (teaching aid) -->
+  <polygon fill="none" stroke="#FFDE8C" stroke-width="14" points="382,424 516,596 382,596"/>
+  <polygon fill="#FFDE8C" points="424,470 474,556 424,556"/>
+
+  <!-- golden board lines -->
+  <g stroke="#FFDE8C" stroke-width="14">
+    <line x1="560" y1="452" x2="660" y2="452"/>
+    <line x1="560" y1="512" x2="660" y2="512"/>
+    <line x1="560" y1="572" x2="660" y2="572"/>
+  </g>
+
+  <!-- stand -->
+  <rect x="492" y="690" width="40" height="72" fill="#FFFFFF"/>
+  <rect x="420" y="762" width="184" height="30" fill="#FFFFFF"/>
+
+  <!-- golden ground line -->
+  <line x1="240" y1="850" x2="800" y2="850" stroke="#FFDE8C" stroke-width="20" stroke-linecap="round"/>
+</svg>
